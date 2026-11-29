@@ -155,13 +155,13 @@
     "tabela": [
       {
         "clube": "Flamengo",
-        "pts": 80,
-        "j": 36,
+        "pts": 81,
+        "j": 37,
         "v": 24,
-        "e": 8,
+        "e": 9,
         "d": 4,
-        "gp": 74,
-        "gc": 31
+        "gp": 76,
+        "gc": 33
       },
       {
         "clube": "Palmeiras",
@@ -225,23 +225,23 @@
       },
       {
         "clube": "Santos",
-        "pts": 50,
-        "j": 36,
-        "v": 13,
+        "pts": 53,
+        "j": 37,
+        "v": 14,
         "e": 11,
         "d": 12,
-        "gp": 51,
-        "gc": 51
+        "gp": 54,
+        "gc": 53
       },
       {
         "clube": "Coritiba",
-        "pts": 45,
-        "j": 36,
+        "pts": 46,
+        "j": 37,
         "v": 12,
-        "e": 9,
+        "e": 10,
         "d": 15,
-        "gp": 41,
-        "gc": 52
+        "gp": 43,
+        "gc": 54
       },
       {
         "clube": "Red Bull Bragantino",
@@ -266,12 +266,12 @@
       {
         "clube": "Vitória",
         "pts": 44,
-        "j": 36,
+        "j": 37,
         "v": 12,
         "e": 8,
-        "d": 16,
-        "gp": 42,
-        "gc": 54
+        "d": 17,
+        "gp": 44,
+        "gc": 57
       },
       {
         "clube": "Botafogo",
@@ -393,26 +393,6 @@
         "tvConsultadaEm": "2026-11-29"
       },
       {
-        "rodada": 37,
-        "mandante": "Coritiba",
-        "visitante": "Flamengo",
-        "data": "2026-11-29",
-        "hora": "16:00",
-        "tv": "Globo e Premiere",
-        "streaming": null,
-        "tvConsultadaEm": "2026-11-29"
-      },
-      {
-        "rodada": 37,
-        "mandante": "Vitória",
-        "visitante": "Santos",
-        "data": "2026-11-29",
-        "hora": "16:00",
-        "tv": "Globo e Premiere",
-        "streaming": "ge tv",
-        "tvConsultadaEm": "2026-11-29"
-      },
-      {
         "rodada": 38,
         "mandante": "Flamengo",
         "visitante": "Chapecoense",
@@ -486,7 +466,7 @@
     ],
     "risco": {
       "formato": 2,
-      "jogosDisputados": 728,
+      "jogosDisputados": 732,
       "sims": 20000,
       "clubes": {
         "Flamengo": {
@@ -507,7 +487,7 @@
         "Athletico Paranaense": {
           "rebaixamento": 0,
           "sulamericana": 100,
-          "libertadores": 81.56
+          "libertadores": 81.69
         },
         "Cruzeiro": {
           "rebaixamento": 0,
@@ -517,65 +497,65 @@
         "Bahia": {
           "rebaixamento": 0,
           "sulamericana": 100,
-          "libertadores": 16.61
+          "libertadores": 16.37
         },
         "Atlético Mineiro": {
           "rebaixamento": 0,
           "sulamericana": 100,
-          "libertadores": 1.84
+          "libertadores": 1.93
         },
         "Santos": {
           "rebaixamento": 0,
-          "sulamericana": 99.71,
+          "sulamericana": 100,
           "libertadores": 0
         },
         "Coritiba": {
           "rebaixamento": 0,
-          "sulamericana": 7.59,
+          "sulamericana": 8.16,
           "libertadores": 0
         },
         "Red Bull Bragantino": {
           "rebaixamento": 0,
-          "sulamericana": 99.97,
+          "sulamericana": 100,
           "libertadores": 0
         },
         "São Paulo": {
           "rebaixamento": 0,
-          "sulamericana": 94.03,
+          "sulamericana": 95.77,
           "libertadores": 0
         },
         "Vitória": {
           "rebaixamento": 0,
-          "sulamericana": 12.9,
+          "sulamericana": 0.7,
           "libertadores": 0
         },
         "Botafogo": {
-          "rebaixamento": 13.49,
+          "rebaixamento": 13.66,
           "sulamericana": 0,
           "libertadores": 0
         },
         "Vasco": {
           "rebaixamento": 0,
-          "sulamericana": 85.81,
+          "sulamericana": 95.37,
           "libertadores": 0
         },
         "Mirassol": {
-          "rebaixamento": 44.35,
+          "rebaixamento": 44.39,
           "sulamericana": 0,
           "libertadores": 0
         },
         "Corinthians": {
-          "rebaixamento": 18.86,
+          "rebaixamento": 18.95,
           "sulamericana": 0,
           "libertadores": 0
         },
         "Internacional": {
-          "rebaixamento": 91.13,
+          "rebaixamento": 91.16,
           "sulamericana": 0,
           "libertadores": 0
         },
         "Grêmio": {
-          "rebaixamento": 32.17,
+          "rebaixamento": 31.85,
           "sulamericana": 0,
           "libertadores": 0
         },
