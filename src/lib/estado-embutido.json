@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizadoEm": "2026-11-28",
+  "atualizadoEm": "2026-11-29",
   "fonte": "ogol.com.br",
   "base": {
     "pontos": 32,
@@ -363,7 +363,7 @@
         "hora": "21:00",
         "tv": "Premiere",
         "streaming": null,
-        "tvConsultadaEm": "2026-11-28"
+        "tvConsultadaEm": "2026-11-29"
       },
       {
         "rodada": 37,
@@ -373,7 +373,7 @@
         "hora": "18:30",
         "tv": null,
         "streaming": "Prime Video",
-        "tvConsultadaEm": "2026-11-28"
+        "tvConsultadaEm": "2026-11-29"
       },
       {
         "rodada": 37,
@@ -383,7 +383,7 @@
         "hora": "18:30",
         "tv": "Premiere",
         "streaming": null,
-        "tvConsultadaEm": "2026-11-28"
+        "tvConsultadaEm": "2026-11-29"
       },
       {
         "rodada": 37,
@@ -400,7 +400,7 @@
         "hora": "18:30",
         "tv": "Premiere",
         "streaming": null,
-        "tvConsultadaEm": "2026-11-28"
+        "tvConsultadaEm": "2026-11-29"
       },
       {
         "rodada": 37,
@@ -410,7 +410,7 @@
         "hora": "16:00",
         "tv": "Globo e Premiere",
         "streaming": null,
-        "tvConsultadaEm": "2026-11-28"
+        "tvConsultadaEm": "2026-11-29"
       },
       {
         "rodada": 37,
@@ -420,7 +420,7 @@
         "hora": "16:00",
         "tv": "Globo e Premiere",
         "streaming": "ge tv",
-        "tvConsultadaEm": "2026-11-28"
+        "tvConsultadaEm": "2026-11-29"
       },
       {
         "rodada": 38,
@@ -604,6 +604,54 @@
   },
   "noticias": [
     {
+      "titulo": "De dívidas a renovações: os desafios de Sergio Janikian na presidência do Corinthians",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/11/29/de-dividas-a-renovacoes-os-desafios-de-sergio-janikian-na-presidencia-do-corinthians.ghtml",
+      "data": "2026-11-29"
+    },
+    {
+      "titulo": "Corinthians x Grêmio: onde assistir ao vivo, horário e escalações",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/sp/futebol/brasileirao-serie-a/noticia/2026/11/29/corinthians-x-gremio-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
+      "data": "2026-11-29"
+    },
+    {
+      "titulo": "Eleito, Janikian elege prioridade como presidente do Corinthians: \"Restaurar a credibilidade\"",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/11/29/eleito-janikian-elege-prioridade-como-presidente-do-corinthians-restaurar-a-credibilidade.ghtml",
+      "data": "2026-11-29"
+    },
+    {
+      "titulo": "Corinthians x São Bento pela Copa Paulista F: veja onde assistir e horário",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/sp/tem-esporte/futebol-feminino/noticia/2026/11/29/corinthians-x-sao-bento-pela-copa-paulista-f-veja-onde-assistir-e-horario.ghtml",
+      "data": "2026-11-29"
+    },
+    {
+      "titulo": "VÍDEO: Coletiva do novo presidente eleito Sérgio Janikian após eleição no Parque São Jorge",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/videos-do-corinthians/130966/coletiva-do-novo-presidente-eleito-sergio-janikian-apos-eleicao-no-parque-sao-jorge",
+      "data": "2026-11-29"
+    },
+    {
+      "titulo": "'Presente de Deus' e pedido de impugnação: conheça Sergio Janikian, novo presidente do Corinthians",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545036/presente-de-deus-e-pedido-de-impugnacao-conheca-sergio-janikian-novo-presidente-do-corinthians",
+      "data": "2026-11-29"
+    },
+    {
+      "titulo": "Corinthians recebe o Grêmio para encaminhar permanência na elite do Brasileirão; saiba tudo",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545003/corinthians-recebe-o-gremio-para-encaminhar-permanencia-na-elite-do-brasileirao-saiba-tudo",
+      "data": "2026-11-29"
+    },
+    {
+      "titulo": "Sergio Janikian é eleito novo presidente do Corinthians",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/11/28/sergio-janikian-e-eleito-novo-presidente-do-corinthians.ghtml",
+      "data": "2026-11-28"
+    },
+    {
       "titulo": "Escalação do Corinthians: Seedorf faz mistério, mas terá força máxima para enfrentar o Grêmio",
       "fonte": "ge",
       "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/11/28/escalacao-do-corinthians-seedorf-faz-misterio-mas-tera-forca-maxima-para-enfrentar-o-gremio.ghtml",
@@ -622,57 +670,9 @@
       "data": "2026-11-28"
     },
     {
-      "titulo": "Presidente do Corinthians admite que atraso de salário dificulta relação com elenco: \"Chateado\"",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/11/28/presidente-do-corinthians-admite-que-atraso-de-salario-dificulta-relacao-com-elenco-chateado.ghtml",
-      "data": "2026-11-28"
-    },
-    {
-      "titulo": "Eleições no Corinthians ocorrem em meio a crise sem precedentes; veja como funciona a votação",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/11/28/eleicoes-no-corinthians-ocorrem-em-meio-a-crise-sem-precedentes-veja-como-funciona-a-votacao.ghtml",
-      "data": "2026-11-28"
-    },
-    {
-      "titulo": "Corinthians escolhe novo presidente neste sábado; conheça os candidatos e suas propostas",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/11/28/corinthians-escolhe-novo-presidente-neste-sabado-conheca-os-candidatos-e-suas-propostas.ghtml",
-      "data": "2026-11-28"
-    },
-    {
-      "titulo": "Corinthians enfrenta São Bento pela primeira vez na história por vaga na semifinal da Copa Paulista",
+      "titulo": "Eleição presidencial do Corinthians registra o segundo menor quórum no Século XXI",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545024/corinthians-enfrenta-sao-bento-pela-primeira-vez-na-historia-por-vaga-na-semifinal-da-copa-paulista",
-      "data": "2026-11-28"
-    },
-    {
-      "titulo": "Sergio Janikian vence eleição e é eleito o novo presidente do Corinthians",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/544985/sergio-janikian-vence-eleicao-e-e-eleito-o-novo-presidente-do-corinthians",
-      "data": "2026-11-28"
-    },
-    {
-      "titulo": "Corinthians busca repetir sequência inédita na temporada diante do Grêmio; saiba qual",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/544998/corinthians-busca-repetir-sequencia-inedita-na-temporada-diante-do-gremio-saiba-qual",
-      "data": "2026-11-28"
-    },
-    {
-      "titulo": "Lucas Macorin destaca olhar para a base feminina do Corinthians e comenta integração das categorias",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/544939/lucas-macorin-destaca-olhar-para-a-base-feminina-do-corinthians-e-comenta-integracao-das-categorias",
-      "data": "2026-11-28"
-    },
-    {
-      "titulo": "Técnico do Corinthians elogia trabalho de psicóloga e garante elenco blindado para decisão",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545010/tecnico-do-corinthians-elogia-trabalho-de-psicologa-e-garante-elenco-blindado-para-decisao",
-      "data": "2026-11-28"
-    },
-    {
-      "titulo": "Corinthians encerra preparação para enfrentar o Grêmio pelo Brasileirão; veja o provável time",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/544981/corinthians-encerra-preparacao-para-enfrentar-o-gremio-pelo-brasileirao-veja-o-provavel-time",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545023/eleicao-presidencial-do-corinthians-registra-o-segundo-menor-quorum-no-seculo-xxi",
       "data": "2026-11-28"
     }
   ]
