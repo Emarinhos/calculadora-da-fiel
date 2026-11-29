@@ -39,3 +39,4 @@
 - 2026-11-27 22:04 (automático, ESPN): Fluminense 0x1 Cruzeiro. Corinthians: 41 pts em 36 jogos.
 - 2026-11-29 08:48 (automático, ESPN): Botafogo 1x2 Bahia. Corinthians: 41 pts em 36 jogos.
 - 2026-11-29 19:07 (automático, ESPN): Coritiba 2x2 Flamengo; Vitória 2x3 Santos. Corinthians: 41 pts em 36 jogos.
+- 2026-11-29 20:38 (automático, ESPN): Corinthians 3x1 Grêmio; Internacional 1x0 Red Bull Bragantino; Mirassol 3x0 Athletico Paranaense. Corinthians: 44 pts em 37 jogos.
