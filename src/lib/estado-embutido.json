@@ -8,9 +8,9 @@
   },
   "pontos": 44,
   "jogosDisputados": 37,
-  "posicao": 15,
-  "posicaoRodada": 36,
-  "posicaoAtualizadaEm": "2026-11-25",
+  "posicao": 14,
+  "posicaoRodada": 37,
+  "posicaoAtualizadaEm": "2026-11-29",
   "corte": 45,
   "jogos": [
     {
@@ -152,6 +152,12 @@
       "posicao": 15,
       "pontos": 41,
       "atualizadoEm": "2026-11-25"
+    },
+    {
+      "rodada": 37,
+      "posicao": 14,
+      "pontos": 44,
+      "atualizadoEm": "2026-11-29"
     }
   ],
   "liga": {
@@ -219,12 +225,12 @@
       {
         "clube": "Atlético Mineiro",
         "pts": 52,
-        "j": 36,
+        "j": 37,
         "v": 14,
         "e": 10,
-        "d": 12,
+        "d": 13,
         "gp": 45,
-        "gc": 41
+        "gc": 43
       },
       {
         "clube": "Santos",
@@ -288,12 +294,12 @@
       },
       {
         "clube": "Vasco",
-        "pts": 47,
-        "j": 36,
-        "v": 13,
+        "pts": 50,
+        "j": 37,
+        "v": 14,
         "e": 8,
         "d": 15,
-        "gp": 47,
+        "gp": 49,
         "gc": 52
       },
       {
@@ -358,13 +364,6 @@
       }
     ],
     "jogos": [
-      {
-        "rodada": 37,
-        "mandante": "Atlético Mineiro",
-        "visitante": "Vasco",
-        "data": "2026-11-29",
-        "hora": "19:30"
-      },
       {
         "rodada": 38,
         "mandante": "Flamengo",
@@ -439,7 +438,7 @@
     ],
     "risco": {
       "formato": 2,
-      "jogosDisputados": 738,
+      "jogosDisputados": 740,
       "sims": 20000,
       "clubes": {
         "Flamengo": {
@@ -460,7 +459,7 @@
         "Athletico Paranaense": {
           "rebaixamento": 0,
           "sulamericana": 100,
-          "libertadores": 62.11
+          "libertadores": 69.19
         },
         "Cruzeiro": {
           "rebaixamento": 0,
@@ -470,12 +469,12 @@
         "Bahia": {
           "rebaixamento": 0,
           "sulamericana": 100,
-          "libertadores": 31.47
+          "libertadores": 30.81
         },
         "Atlético Mineiro": {
           "rebaixamento": 0,
           "sulamericana": 100,
-          "libertadores": 6.43
+          "libertadores": 0
         },
         "Santos": {
           "rebaixamento": 0,
@@ -484,7 +483,7 @@
         },
         "Coritiba": {
           "rebaixamento": 0,
-          "sulamericana": 7.64,
+          "sulamericana": 5.82,
           "libertadores": 0
         },
         "Red Bull Bragantino": {
@@ -494,26 +493,26 @@
         },
         "São Paulo": {
           "rebaixamento": 0,
-          "sulamericana": 96.3,
+          "sulamericana": 94.19,
           "libertadores": 0
         },
         "Vitória": {
           "rebaixamento": 0,
-          "sulamericana": 0.72,
+          "sulamericana": 0,
           "libertadores": 0
         },
         "Botafogo": {
-          "rebaixamento": 42.08,
+          "rebaixamento": 41.72,
           "sulamericana": 0,
           "libertadores": 0
         },
         "Vasco": {
           "rebaixamento": 0,
-          "sulamericana": 95.35,
+          "sulamericana": 100,
           "libertadores": 0
         },
         "Mirassol": {
-          "rebaixamento": 13.26,
+          "rebaixamento": 13.48,
           "sulamericana": 0,
           "libertadores": 0
         },
@@ -523,12 +522,12 @@
           "libertadores": 0
         },
         "Internacional": {
-          "rebaixamento": 80.97,
+          "rebaixamento": 81.01,
           "sulamericana": 0,
           "libertadores": 0
         },
         "Grêmio": {
-          "rebaixamento": 63.68,
+          "rebaixamento": 63.78,
           "sulamericana": 0,
           "libertadores": 0
         },
