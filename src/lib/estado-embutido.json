@@ -546,6 +546,42 @@
   },
   "noticias": [
     {
+      "titulo": "Memphis faz tratamento na coxa e deve desfalcar Corinthians em último jogo no Brasileirão",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/11/30/memphis-faz-tratamento-na-coxa-e-deve-desfalcar-corinthians-em-ultimo-jogo-no-brasileirao.ghtml",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Classificação do segundo turno: Cruzeiro assume a liderança, seguido de Flamengo e Santos",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/gato-mestre/noticia/2026/11/30/classificacao-do-segundo-turno-cruzeiro-assume-a-lideranca-seguido-de-flamengo-e-santos.ghtml",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Fernando Alba é favorito para assumir a diretoria de futebol do Corinthians",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/11/30/fernando-alba-e-favorito-para-assumir-a-diretoria-de-futebol-do-corinthians.ghtml",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Corinthians cria comitê de transição para nova gestão, e Stabile se reúne com Janikian",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/11/30/corinthians-cria-comite-de-transicao-para-nova-gestao-veja-nomes.ghtml",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "André Ramalho chora em possível adeus à Arena pelo Corinthians: \"Pode ter sido meu último jogo\"",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/11/30/andre-ramalho-chora-em-possivel-adeus-da-arena-pelo-corinthians-pode-ter-sido-meu-ultimo-jogo.ghtml",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Cuiabá critica proteção judicial ao Corinthians e fala em “doping financeiro”",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/mt/futebol/times/cuiaba/noticia/2026/11/30/cuiaba-critica-protecao-judicial-ao-corinthians-e-fala-em-doping-financeiro.ghtml",
+      "data": "2026-11-30"
+    },
+    {
       "titulo": "Memphis dá recado à nova gestão do Corinthians e deixa futuro indefinido: \"Não somos pagos\"",
       "fonte": "ge",
       "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/11/30/memphis-da-recado-a-nova-gestao-do-corinthians-e-deixa-futuro-indefinido-nao-somos-pagos.ghtml",
@@ -558,63 +594,27 @@
       "data": "2026-11-30"
     },
     {
-      "titulo": "Proteção judicial pedida pelo Corinthians contempla dívidas de R$ 862 milhões com 160 credores",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/11/30/protecao-judicial-pedida-pelo-corinthians-contempla-dividas-de-r-862-milhoes-com-160-credores.ghtml",
-      "data": "2026-11-30"
-    },
-    {
-      "titulo": "Viralizou: 500 vezes Neymar, golaço contra, Tite hostilizado e Leila baila até o chão com tetra do Palmeiras",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/pe/futebol/noticia/2026/11/30/viralizou-500-vezes-neymar-golaco-contra-tite-hostilizado-e-leila-baila-ate-o-chao-com-tetra-do-palmeiras.ghtml",
-      "data": "2026-11-30"
-    },
-    {
-      "titulo": "Análise: Corinthians tem início avassalador, evolui com Seedorf e encaminha salvação",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/11/30/analise-corinthians-tem-inicio-avassalador-evolui-com-seedorf-e-encaminha-salvacao.ghtml",
-      "data": "2026-11-30"
-    },
-    {
-      "titulo": "Seedorf explica substituição de Memphis e reflete sobre temporada do camisa 10 do Corinthians",
+      "titulo": "Fortes desabafos no vestiário marcam bastidores da vitória do Corinthians sobre o Grêmio",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545114/seedorf-explica-substituicao-de-memphis-e-reflete-sobre-temporada-do-camisa-10-do-corinthians",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545214/fortes-desabafos-no-vestiario-marcam-bastidores-da-vitoria-do-corinthians-sobre-o-gremio",
       "data": "2026-11-30"
     },
     {
-      "titulo": "Meia do Corinthians é titular em classificação da Seleção no Mundial Sub-17; zagueiro ganha minutos",
+      "titulo": "Corinthians anuncia parceria inédita para coleção de sandálias alvinegras",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545164/meia-do-corinthians-e-titular-em-classificacao-da-selecao-no-mundial-sub-17-zagueiro-ganha-minutos",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545174/corinthians-anuncia-parceria-inedita-para-colecao-de-sandalias-alvinegras",
       "data": "2026-11-30"
     },
     {
-      "titulo": "STJD aplica suspensão a jogadora do Corinthians Sub-17 e multa clube por atrasos no Brasileirão",
+      "titulo": "Corinthians reage no segundo tempo, empata com Magnus e deixa decisão do Paulista em aberto",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545163/stjd-aplica-suspensao-a-jogadora-do-corinthians-sub-17-e-multa-clube-por-atrasos-no-brasileirao",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545206/corinthians-reage-no-segundo-tempo-empata-com-magnus-e-deixa-decisao-do-paulista-em-aberto",
       "data": "2026-11-30"
     },
     {
-      "titulo": "Presidente eleito do Corinthians busca diálogo com MP sobre intervenção e garante auditoria isenta",
+      "titulo": "Seedorf elogia dedicação e entrega de dupla artilheira do Corinthians",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545053/presidente-eleito-do-corinthians-busca-dialogo-com-mp-sobre-intervencao-e-garante-auditoria-isenta",
-      "data": "2026-11-30"
-    },
-    {
-      "titulo": "Corinthians traça plano para contratar Kaio César em definitivo; saiba mais",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545161/corinthians-traca-plano-para-contratar-kaio-cesar-em-definitivo-saiba-mais",
-      "data": "2026-11-30"
-    },
-    {
-      "titulo": "Justiça acata parte do pedido do Corinthians e suspende dívidas e cobranças de quase R$ 900 milhões",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545160/justica-acata-parte-do-pedido-do-corinthians-e-suspende-dividas-e-cobrancas-de-quase-r-900-milhoes",
-      "data": "2026-11-30"
-    },
-    {
-      "titulo": "Corinthians encara semana com fim do Brasileirão e jogos decisivos na base e no futsal",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545145/corinthians-encara-semana-decisiva-com-fim-do-brasileirao-e-jogos-decisivos-na-base-e-no-futsal",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545115/seedorf-elogia-dedicacao-e-entrega-de-dupla-artilheira-do-corinthians",
       "data": "2026-11-30"
     }
   ]
