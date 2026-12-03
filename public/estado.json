@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizadoEm": "2026-11-29",
+  "atualizadoEm": "2026-12-03",
   "fonte": "ogol.com.br",
   "base": {
     "pontos": 32,
@@ -369,63 +369,90 @@
         "mandante": "Flamengo",
         "visitante": "Chapecoense",
         "data": "2026-12-02",
-        "hora": "21:30"
+        "hora": "21:30",
+        "tv": "Premiere",
+        "streaming": null,
+        "tvConsultadaEm": "2026-12-03"
       },
       {
         "rodada": 38,
         "mandante": "Vasco",
         "visitante": "Vitória",
         "data": "2026-12-02",
-        "hora": "21:30"
+        "hora": "21:30",
+        "tv": null,
+        "streaming": "Prime Video",
+        "tvConsultadaEm": "2026-12-03"
       },
       {
         "rodada": 38,
         "mandante": "Santos",
         "visitante": "Botafogo",
         "data": "2026-12-02",
-        "hora": "21:30"
+        "hora": "21:30",
+        "tv": "Globo e Premiere",
+        "streaming": "ge tv",
+        "tvConsultadaEm": "2026-12-03"
       },
       {
         "rodada": 38,
         "mandante": "Palmeiras",
         "visitante": "Coritiba",
         "data": "2026-12-02",
-        "hora": "21:30"
+        "hora": "21:30",
+        "tv": "Premiere",
+        "streaming": null,
+        "tvConsultadaEm": "2026-12-03"
       },
       {
         "rodada": 38,
         "mandante": "Red Bull Bragantino",
         "visitante": "Fluminense",
         "data": "2026-12-02",
-        "hora": "21:30"
+        "hora": "21:30",
+        "tv": "Premiere",
+        "streaming": null,
+        "tvConsultadaEm": "2026-12-03"
       },
       {
         "rodada": 38,
         "mandante": "Cruzeiro",
         "visitante": "Internacional",
         "data": "2026-12-02",
-        "hora": "21:30"
+        "hora": "21:30",
+        "tv": "SporTV e Premiere",
+        "streaming": null,
+        "tvConsultadaEm": "2026-12-03"
       },
       {
         "rodada": 38,
         "mandante": "Grêmio",
         "visitante": "Mirassol",
         "data": "2026-12-02",
-        "hora": "21:30"
+        "hora": "21:30",
+        "tv": "Globo e Premiere",
+        "streaming": null,
+        "tvConsultadaEm": "2026-12-03"
       },
       {
         "rodada": 38,
         "mandante": "Athletico Paranaense",
         "visitante": "São Paulo",
         "data": "2026-12-02",
-        "hora": "21:30"
+        "hora": "21:30",
+        "tv": "Premiere e Record",
+        "streaming": "CazéTV",
+        "tvConsultadaEm": "2026-12-03"
       },
       {
         "rodada": 38,
         "mandante": "Bahia",
         "visitante": "Atlético Mineiro",
         "data": "2026-12-02",
-        "hora": "21:30"
+        "hora": "21:30",
+        "tv": "Globo e Premiere",
+        "streaming": null,
+        "tvConsultadaEm": "2026-12-03"
       },
       {
         "rodada": 38,
@@ -433,7 +460,9 @@
         "visitante": "Corinthians",
         "data": "2026-12-02",
         "hora": "21:30",
-        "tv": null
+        "tv": "Globo e Premiere",
+        "streaming": null,
+        "tvConsultadaEm": "2026-12-03"
       }
     ],
     "risco": {
@@ -546,76 +575,76 @@
   },
   "noticias": [
     {
-      "titulo": "Corinthians visita o Remo na despedida do Brasileirão de olho em vaga na Sul-Americana; saiba tudo",
+      "titulo": "Seedorf destaca caráter do elenco do Corinthians: \"Mostraram que o dinheiro não é a motivação deles\"",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/03/seedorf-destaca-carater-do-elenco-do-corinthians-mostraram-que-o-dinheiro-nao-e-a-motivacao-deles.ghtml",
+      "data": "2026-12-03"
+    },
+    {
+      "titulo": "VÍDEO: Melhores Momentos: Remo 0x3 Corinthians | 38ª Rodada | Campeonato Brasileiro 2026",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545259/corinthians-visita-o-remo-na-despedida-do-brasileirao-de-olho-em-vaga-na-sul-americana-saiba-tudo",
+      "url": "https://www.meutimao.com.br/videos-do-corinthians/131060/melhores-momentos-remo-0x3-corinthians-38-rodada-campeonato-brasileiro-2026",
+      "data": "2026-12-03"
+    },
+    {
+      "titulo": "Hugo Souza desabafa após fim do Brasileirão e manda recado para dirigentes do Corinthians",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545383/hugo-souza-desabafa-apos-fim-do-brasileirao-e-manda-recado-para-dirigentes-do-corinthians",
+      "data": "2026-12-03"
+    },
+    {
+      "titulo": "Seedorf explica reunião dos jogadores no gramado e cobra respeito ao elenco do Corinthians",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545376/seedorf-explica-reuniao-dos-jogadores-no-gramado-e-cobra-respeito-ao-elenco-do-corinthians",
+      "data": "2026-12-03"
+    },
+    {
+      "titulo": "VÍDEO: Hugo Souza manda recado para a Fiel e fala sobre jogadores que podem sair do Corinthians",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/videos-do-corinthians/131057/hugo-souza-manda-recado-para-a-fiel-e-fala-sobre-jogadores-que-podem-sair-do-corinthians",
+      "data": "2026-12-03"
+    },
+    {
+      "titulo": "VÍDEO: Raniele faz forte desabafo após vitória do Corinthians contra o Remo",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/videos-do-corinthians/131055/raniele-faz-forte-desabafo-apos-vitoria-do-corinthians-contra-o-remo",
+      "data": "2026-12-03"
+    },
+    {
+      "titulo": "Atacantes são destaques em noite de notas altas da Fiel em vitória do Corinthians",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545370/atacantes-sao-destaques-em-noite-de-notas-altas-da-fiel-em-vitoria-do-corinthians",
+      "data": "2026-12-03"
+    },
+    {
+      "titulo": "VÍDEO: Coletiva do técnico Seedorf após vitória do Corinthians contra o Remo no Mangueirão",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/videos-do-corinthians/131054/coletiva-do-tecnico-seedorf-apos-vitoria-do-corinthians-contra-o-remo-no-mangueirao",
+      "data": "2026-12-03"
+    },
+    {
+      "titulo": "Yuri Alberto marca pela primeira vez fora de casa em vitória do Corinthians sobre o Remo",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545352/yuri-alberto-marca-pela-primeira-vez-fora-de-casa-em-vitoria-do-corinthians-sobre-o-remo",
+      "data": "2026-12-03"
+    },
+    {
+      "titulo": "Perda de pontos na Fifa colocará o Corinthians na zona do rebaixamento no Brasileirão",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/02/perda-de-pontos-na-fifa-por-dividas-rebaixaria-o-corinthians-no-brasileirao.ghtml",
       "data": "2026-12-02"
     },
     {
-      "titulo": "Angileri tem edema muscular e vira desfalque no Corinthians",
+      "titulo": "Copa Sul-Americana: veja os times classificados para a edição de 2027",
       "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/01/angileri-sofre-edema-muscular-e-vira-desfalque-no-corinthians.ghtml",
-      "data": "2026-12-01"
+      "url": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/copa-sul-americana/noticia/2026/12/02/copa-sul-americana-veja-os-times-classificados-para-a-edicao-de-2027.ghtml",
+      "data": "2026-12-02"
     },
     {
-      "titulo": "Favoritismos #38: dicas, palpites e chances no Brasileirão",
+      "titulo": "Atuações do Corinthians: Bidu e Kaio César são os melhores contra o Remo; dê suas notas",
       "fonte": "ge",
-      "url": "https://ge.globo.com/gato-mestre/dicas/noticia/2026/12/01/favoritismos-38-dicas-palpites-e-chances-no-brasileirao.ghtml",
-      "data": "2026-12-01"
-    },
-    {
-      "titulo": "Palpites e dicas para Remo x Corinthians pelo Brasileirão",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/gato-mestre/dicas/noticia/2026/12/01/palpites-e-dicas-para-remo-x-corinthians-pelo-brasileirao.ghtml",
-      "data": "2026-12-01"
-    },
-    {
-      "titulo": "Celso Campello será o novo diretor financeiro do Corinthians",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/01/celso-campello-sera-o-novo-diretor-financeiro-do-corinthians.ghtml",
-      "data": "2026-12-01"
-    },
-    {
-      "titulo": "Corinthians desembarca em Belém para tentar vaga na Sul-Americana; veja relacionados",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/01/corinthians-desembarca-em-belem-para-tentar-vaga-na-sul-americana-veja-relacionados.ghtml",
-      "data": "2026-12-01"
-    },
-    {
-      "titulo": "Multas, gancho de 18 e 14 jogos: veja punições por briga na final do Paulista Feminino sub-20",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/futebol-feminino/noticia/2026/12/01/multas-gancho-de-18-e-14-jogos-veja-punicoes-por-briga-na-final-do-paulista-feminino-sub-20.ghtml",
-      "data": "2026-12-01"
-    },
-    {
-      "titulo": "Corinthians não paga R$ 200 mil em transporte de luxo para Memphis e é cobrado na Justiça",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/01/corinthians-da-calote-de-r-200-mil-em-transporte-de-luxo-para-memphis-e-e-cobrado-na-justica.ghtml",
-      "data": "2026-12-01"
-    },
-    {
-      "titulo": "Corinthians sofre mais seis transfer bans da Fifa e corre risco de perder pontos no Brasileirão",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/01/corinthians-sofre-mais-seis-transfer-bans-da-fifa-e-chega-a-oito-punicoes.ghtml",
-      "data": "2026-12-01"
-    },
-    {
-      "titulo": "Tite retorna ao CT do Corinthians durante treino do Botafogo antes da última rodada do Brasileirão",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545287/tite-retorna-ao-ct-do-corinthians-durante-treino-do-botafogo-antes-da-ultima-rodada-do-brasileirao",
-      "data": "2026-12-01"
-    },
-    {
-      "titulo": "Atacante do Corinthians lidera número de gols no Brasileirão desde a chegada de Seedorf",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545177/atacante-do-corinthians-lidera-numero-de-gols-no-brasileirao-desde-a-chegada-de-seedorf",
-      "data": "2026-12-01"
-    },
-    {
-      "titulo": "Corinthians é atropelado pela Liga São Caetano e sai atrás na final do Paulista Sub-20 de Futsal",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545284/corinthians-e-atropelado-pela-liga-sao-caetano-e-sai-atras-na-final-do-paulista-sub-20-de-futsal",
-      "data": "2026-12-01"
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/02/atuacoes-do-corinthians-bidu-e-kaio-cesar-sao-os-melhores-em-vitoria-contra-o-remo-de-suas-notas.ghtml",
+      "data": "2026-12-02"
     }
   ]
 }
