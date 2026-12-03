@@ -41,3 +41,4 @@
 - 2026-11-29 19:07 (automático, ESPN): Coritiba 2x2 Flamengo; Vitória 2x3 Santos. Corinthians: 41 pts em 36 jogos.
 - 2026-11-29 20:38 (automático, ESPN): Corinthians 3x1 Grêmio; Internacional 1x0 Red Bull Bragantino; Mirassol 3x0 Athletico Paranaense. Corinthians: 44 pts em 37 jogos.
 - 2026-11-29 21:33 (automático, ESPN): Atlético Mineiro 0x2 Vasco. Rodada 37 encerrada: Corinthians em 14º. Corinthians: 44 pts em 37 jogos.
+- 2026-12-03 14:13 (automático, ESPN): Athletico Paranaense 1x1 São Paulo; Bahia 2x1 Atlético Mineiro; Cruzeiro 3x2 Internacional; Flamengo 0x0 Chapecoense; Grêmio 1x0 Mirassol; Palmeiras 1x1 Coritiba; Red Bull Bragantino 2x1 Fluminense; Remo 0x3 Corinthians; Santos 4x0 Botafogo; Vasco 3x0 Vitória. Rodada 38 encerrada: Corinthians em 12º. Corinthians: 47 pts em 38 jogos.
