@@ -483,6 +483,30 @@
   },
   "noticias": [
     {
+      "titulo": "Corinthians anuncia saída de Vic Albuquerque, maior artilheira da história das Brabas",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/04/corinthians-anuncia-saida-de-vic-albuquerque-maior-artilheira-da-historia-das-brabas.ghtml",
+      "data": "2026-12-04"
+    },
+    {
+      "titulo": "Hugo defende Yuri e não descarta novas saídas no Corinthians: \"Ninguém trabalha de graça\"",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/04/hugo-defende-yuri-e-nao-descarta-novas-saidas-no-corinthians-ninguem-trabalha-de-graca.ghtml",
+      "data": "2026-12-04"
+    },
+    {
+      "titulo": "Sócrates brasileiro: oito motivos para assistir à série de Walter Salles sobre o ídolo do Corinthians",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/04/socrates-brasileiro-oito-motivos-para-assistir-a-serie-de-walter-salles-sobre-o-idolo-do-corinthians.ghtml",
+      "data": "2026-12-04"
+    },
+    {
+      "titulo": "Aguero revela conversas com Memphis Depay, do Corinthians, para levá-lo ao Independiente",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/04/aguero-revela-conversas-com-memphis-depay-do-corinthians-para-leva-lo-ao-independiente.ghtml",
+      "data": "2026-12-04"
+    },
+    {
       "titulo": "Yuri Alberto desperta interesse de West Ham e Atalanta enquanto tenta rescisão com o Corinthians",
       "fonte": "ge",
       "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/04/na-justica-contra-o-corinthians-yuri-alberto-desperta-interesse-de-west-ham-e-atalanta.ghtml",
@@ -507,51 +531,27 @@
       "data": "2026-12-04"
     },
     {
-      "titulo": "Diretoria do Corinthians busca dinheiro para pagar atrasados e tenta conter insatisfação do elenco",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/04/diretoria-do-corinthians-busca-dinheiro-para-pagar-atrasados-e-tenta-conter-insatisfacao-do-elenco.ghtml",
+      "titulo": "Corinthians busca quebrar tabu na Copinha Feminina para chegar à semifinal; saiba qual",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545482/corinthians-busca-quebrar-tabu-na-copinha-feminina-para-chegar-a-semifinal-saiba-qual",
       "data": "2026-12-04"
     },
     {
-      "titulo": "Corinthians aposta em retrospecto histórico para quebrar tabu contra Santos em finais",
+      "titulo": "Ídolo de clube argentino revela conversa para tentar contratar atacante do Corinthians",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545446/corinthians-aposta-em-retrospecto-historico-para-quebrar-tabu-contra-santos-em-finais",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545513/idolo-de-clube-argentino-revela-conversa-para-tentar-contratar-atacante-do-corinthians",
       "data": "2026-12-04"
     },
     {
-      "titulo": "Volante do Corinthians revela alívio com permanência e aponta dificuldades do elenco",
+      "titulo": "Executivo da base revela indefinição sobre futuro no Corinthians após eleição de novo presidente",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545405/volante-do-corinthians-revela-alivio-com-permanencia-e-aponta-dificuldades-do-elenco",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545498/executivo-da-base-revela-indefinicao-sobre-futuro-no-corinthians-apos-eleicao-de-novo-presidente",
       "data": "2026-12-04"
     },
     {
-      "titulo": "Relembre as últimas vezes que um jogador rescindiu o contrato de forma unilateral com o Corinthians",
+      "titulo": "Corinthians anuncia saída de Vic Albuquerque",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545472/relembre-as-ultimas-vezes-que-um-jogador-rescindiu-o-contrato-de-forma-unilateral-com-o-corinthians",
-      "data": "2026-12-04"
-    },
-    {
-      "titulo": "Corinthians abre venda de ingressos para final da Copa Paulista Feminina",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545478/corinthians-abre-venda-de-ingressos-para-final-da-copa-paulista-feminina",
-      "data": "2026-12-04"
-    },
-    {
-      "titulo": "Técnico do Sub-20 do Corinthians recusa proposta do Avaí",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545475/tecnico-do-sub-20-do-corinthians-recusa-proposta-do-avai",
-      "data": "2026-12-04"
-    },
-    {
-      "titulo": "Situação financeira do Corinthians abre brecha para outros jogadores pedirem rescisão na Justiça",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545474/situacao-financeira-do-corinthians-abre-brecha-para-outros-jogadores-pedirem-rescisao-na-justica",
-      "data": "2026-12-04"
-    },
-    {
-      "titulo": "Jornal italiano destaca trabalho de Seedorf no Corinthians e chama reação de 'milagre'",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545471/jornal-italiano-destaca-trabalho-de-seedorf-no-corinthians-e-chama-reacao-de-milagre",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545510/corinthians-anuncia-saida-de-vic-albuquerque",
       "data": "2026-12-04"
     }
   ]
