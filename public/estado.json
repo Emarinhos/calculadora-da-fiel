@@ -483,6 +483,36 @@
   },
   "noticias": [
     {
+      "titulo": "André pede rescisão de contrato com o Corinthians em meio à negociação com o Napoli",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/08/andre-notifica-corinthians-e-cogita-rescisao-em-meio-a-negociacao-com-o-napoli.ghtml",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Corinthians tem semana decisiva para definir permanências após pedidos de Seedorf",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/08/corinthians-tem-semana-decisiva-para-definir-permanencias-apos-pedidos-de-seedorf.ghtml",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "CBF divulga rankings do futebol feminino para 2027; veja os 20 melhores clubes",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/rn/futebol/futebol-feminino/noticia/2026/12/08/cbf-divulga-rankings-do-futebol-feminino-para-2027-veja-os-20-melhores-clubes.ghtml",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Diego Cerri recusa convite para ser executivo do Corinthians",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/08/diego-cerri-recusa-convite-para-ser-executivo-do-corinthians.ghtml",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Corinthians tem pressa para vender André ao Napoli e quer que jogador abra mão de milhões",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/08/corinthians-tem-pressa-para-vender-andre-ao-napoli-e-quer-que-jogador-abra-mao-de-milhoes.ghtml",
+      "data": "2026-12-08"
+    },
+    {
       "titulo": "Diego Cerri se reúne com Janikian, que busca segundo executivo para o futebol do Corinthians",
       "fonte": "ge",
       "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/08/diego-cerri-se-reune-com-janikian-que-busca-segundo-executivo-para-o-futebol-do-corinthians.ghtml",
@@ -501,57 +531,27 @@
       "data": "2026-12-08"
     },
     {
-      "titulo": "Promessas descumpridas e insatisfação: por que Yuri Alberto processa o Corinthians",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/08/promessas-descumpridas-e-insatisfacao-por-que-yuri-alberto-processa-o-corinthians.ghtml",
-      "data": "2026-12-08"
-    },
-    {
-      "titulo": "Qual foi a melhor contratação dos clubes da Série A em 2026? Vote",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/ba/futebol/brasileirao-serie-a/noticia/2026/12/08/qual-foi-a-melhor-contratacao-dos-clubes-da-serie-a-em-2026-vote.ghtml",
-      "data": "2026-12-08"
-    },
-    {
-      "titulo": "Meia do Corinthians analisa campanha na Copa do Mundo Sub-17 e destaca aprendizados com o grupo",
+      "titulo": "André Luiz notifica o Corinthians sobre atrasos e caso pode ir à Justiça por rescisão unilateral",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545644/meia-do-corinthians-analisa-campanha-na-copa-do-mundo-sub-17-e-destaca-aprendizados-com-o-grupo",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545723/andre-luiz-notifica-o-corinthians-sobre-atrasos-e-caso-pode-ir-a-justica-por-rescisao-unilateral",
       "data": "2026-12-08"
     },
     {
-      "titulo": "Corinthians encaminha venda de André Luiz ao Napoli e ficará com 70% do negócio; entenda",
+      "titulo": "Executivo da base explica entraves nas vendas do Corinthians e projeta espaço para jovens em 2027",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545691/corinthians-encaminha-venda-de-andre-ao-napoli-e-ficara-com-70-por-cento-do-negocio-entenda",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545671/executivo-da-base-explica-entraves-nas-vendas-do-corinthians-e-projeta-espaco-para-jovens-em-2027",
       "data": "2026-12-08"
     },
     {
-      "titulo": "Corinthians pode iniciar próxima temporada sem um terço dos gols de 2026; entenda",
+      "titulo": "Estádio do Corinthians recebe segunda edição do Festival Submundo 808",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545607/corinthians-pode-iniciar-proxima-temporada-sem-um-terco-dos-gols-de-2026-entenda",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545719/estadio-do-corinthians-recebe-segunda-edicao-do-festival-submundo-808",
       "data": "2026-12-08"
     },
     {
-      "titulo": "Corinthians encaminha patrocínio com empresa de consórcios para uniforme em 2027",
+      "titulo": "Corinthians encerra 2026 com o segundo melhor desempenho defensivo da década",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545688/corinthians-encaminha-patrocinio-com-empresa-de-consorcios-para-uniforme-em-2027",
-      "data": "2026-12-08"
-    },
-    {
-      "titulo": "Ginásio do Corinthians recebe Mundial de Clubes de Vôlei Feminino a partir desta terça",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545672/ginasio-do-corinthians-recebe-mundial-de-clubes-de-volei-feminino-a-partir-desta-terca",
-      "data": "2026-12-08"
-    },
-    {
-      "titulo": "Corinthians é ultrapassado por rival e cai uma posição no Ranking Nacional de Clubes da CBF",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545646/corinthians-e-ultrapassado-por-rival-e-cai-uma-posicao-no-ranking-nacional-de-clubes-da-cbf",
-      "data": "2026-12-08"
-    },
-    {
-      "titulo": "Presidente eleito do Corinthians dá prazo para entrada de recursos e garante quitação de dívidas",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545663/presidente-eleito-do-corinthians-da-prazo-para-entrada-de-recursos-e-garante-quitacao-de-dividas",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/545645/corinthians-encerra-2026-com-o-segundo-melhor-desempenho-defensivo-da-decada",
       "data": "2026-12-08"
     }
   ]
