@@ -483,6 +483,18 @@
   },
   "noticias": [
     {
+      "titulo": "Corinthians ainda precisa quitar dois transfer bans para voltar a contratar jogadores",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/17/corinthians-ainda-precisa-quitar-dois-transfer-bans-para-voltar-a-contratar-jogadores.ghtml",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Copa Sul-Americana 2027: veja classificados e quando os brasileiros estreiam",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/copa-sul-americana/noticia/2026/12/17/copa-sul-americana-2027-veja-classificados-e-quando-os-brasileiros-estreiam.ghtml",
+      "data": "2026-12-17"
+    },
+    {
       "titulo": "CBF divulga calendário do futebol feminino para 2027; veja as novidades",
       "fonte": "ge",
       "url": "https://ge.globo.com/mg/futebol/futebol-feminino/noticia/2026/12/16/cbf-divulga-calendario-do-futebol-feminino-para-2027-veja-as-novidades.ghtml",
@@ -519,15 +531,9 @@
       "data": "2026-12-16"
     },
     {
-      "titulo": "Corinthians assina renovação do patrocínio com o banco BMG",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/16/corinthians-assina-renovacao-do-patrocinio-com-o-banco-bmg.ghtml",
-      "data": "2026-12-16"
-    },
-    {
-      "titulo": "Corinthians paga dívida com auxiliares de Vítor Pereira e derruba risco de rebaixamento",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/16/corinthians-quita-pendencias-com-comissao-de-vitor-pereira-e-derruba-risco-de-rebaixamento.ghtml",
+      "titulo": "Artilharia do Sub-17 do Corinthians finaliza com meio-campista no topo e 'estreantes' em destaque",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546159/artilharia-do-sub-17-do-corinthians-finaliza-com-meio-campista-no-topo-e-estreantes-em-destaque",
       "data": "2026-12-16"
     },
     {
@@ -546,12 +552,6 @@
       "titulo": "Zagueiro do Sub-17 exalta elenco campeão e diz estar de olho na Copinha",
       "fonte": "Meu Timão",
       "url": "https://www.meutimao.com.br/noticias-do-corinthians/546163/zagueiro-do-sub-17-exalta-elenco-campeao-e-diz-estar-de-olho-na-copinha",
-      "data": "2026-12-16"
-    },
-    {
-      "titulo": "Membro do Cori vai à Justiça para liberar posse provisória de Janikian e conselheiros no Corinthians",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546201/membro-do-cori-vai-a-justica-para-liberar-posse-provisoria-de-janikian-e-conselheiros-no-corinthians",
       "data": "2026-12-16"
     }
   ]
