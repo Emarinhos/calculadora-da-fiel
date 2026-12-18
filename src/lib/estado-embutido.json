@@ -483,6 +483,18 @@
   },
   "noticias": [
     {
+      "titulo": "Sorocaba x Corinthians: final do Paulista de Futsal tem briga generalizada e seis expulsões",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/sp/tem-esporte/futsal/noticia/2026/12/17/sorocaba-x-corinthians-final-do-paulista-de-futsal-tem-briga-generalizada-e-seis-expulsoes.ghtml",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Flamengo vence o Paulistano e encerra sequência de derrotas no NBB",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/basquete/noticia/2026/12/17/flamengo-vence-o-paulistano-e-encerra-sequencia-de-derrotas-no-nbb.ghtml",
+      "data": "2026-12-17"
+    },
+    {
       "titulo": "Inter propõe ao Corinthians troca de Alan Patrick por Gui Negão",
       "fonte": "ge",
       "url": "https://ge.globo.com/rs/futebol/noticia/2026/12/17/inter-propoe-ao-corinthians-troca-de-alan-patrick-por-gui-negao.ghtml",
@@ -513,45 +525,33 @@
       "data": "2026-12-17"
     },
     {
-      "titulo": "Atacante emprestada pelo Corinthians vive melhor sequência da carreira e tem futuro indefinido",
+      "titulo": "Show de Roberto Carlos no Ginásio do Corinthians é adiado; veja nova data",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546192/atacante-emprestada-pelo-corinthians-vive-melhor-sequencia-da-carreira-e-tem-futuro-indefinido",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546247/show-de-roberto-carlos-no-ginasio-do-corinthians-e-adiado-veja-nova-data",
       "data": "2026-12-17"
     },
     {
-      "titulo": "Moscardo revela disputa saudável de posição com companheiro artilheiro do Sub-17",
+      "titulo": "Corinthians bate o Botafogo fora de casa e alcança sete vitórias consecutivas no NBB",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546152/moscardo-revela-disputa-saudavel-de-posicao-com-companheiro-artilheiro-do-sub-17",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546232/corinthians-bate-o-botafogo-fora-de-casa-e-alcanca-sete-vitorias-consecutivas-no-nbb",
       "data": "2026-12-17"
     },
     {
-      "titulo": "Centroavante do Corinthians desperta interesse de clube da Série B",
+      "titulo": "Corinthians rescinde com goleira que jogou apenas uma partida",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546239/centroavante-do-corinthians-desperta-interesse-de-clube-da-serie-b",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546246/corinthians-rescinde-com-goleira-que-jogou-apenas-uma-partida",
       "data": "2026-12-17"
     },
     {
-      "titulo": "Corinthians conhece possíveis adversários da Copa Sul-Americana 2027; confira",
+      "titulo": "Justiça nega pedido para liberar posse provisória de Janikian e conselheiros no Corinthians",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546235/corinthians-conhece-possiveis-adversarios-da-copa-sul-americana-2027-confira",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546245/justica-nega-pedido-para-liberar-posse-provisoria-de-janikian-e-conselheiros-no-corinthians",
       "data": "2026-12-17"
     },
     {
-      "titulo": "Ex-zagueiro do Corinthians brinca com momento inusitado ao lado de Tevez",
+      "titulo": "Técnico do Corinthians Sub-17 brinca com vitória sobre ex-clube e valoriza campanha do rival",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546214/ex-zagueiro-do-corinthians-brinca-com-momento-inusitado-ao-lado-de-tevez",
-      "data": "2026-12-17"
-    },
-    {
-      "titulo": "Corinthians define Celso Campello como diretor administrativo financeiro na gestão de Janikian",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546234/corinthians-define-celso-campello-como-diretor-administrativo-financeiro-na-gestao-de-janikian",
-      "data": "2026-12-17"
-    },
-    {
-      "titulo": "Técnico do Corinthians projeta novos títulos no Sub-17 e exalta força do elenco após desfalques",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546155/tecnico-do-corinthians-projeta-novos-titulos-no-sub-17-e-exalta-forca-do-elenco-apos-desfalques",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546157/tecnico-do-corinthians-sub-17-brinca-com-vitoria-sobre-ex-clube-e-valoriza-campanha-do-rival",
       "data": "2026-12-17"
     }
   ]
