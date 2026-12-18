@@ -483,6 +483,18 @@
   },
   "noticias": [
     {
+      "titulo": "Dos cortes no elenco aos títulos: os bastidores da reconstrução da base do Corinthians",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/18/dos-cortes-no-elenco-aos-titulos-os-bastidores-da-reconstrucao-da-base-do-corinthians.ghtml",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Sorocaba vence o Corinthians em final tensa e é octacampeão do Paulista de Futsal",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/sp/tem-esporte/futsal/noticia/2026/12/17/sorocaba-vence-o-corinthians-em-final-tensa-e-e-octacampeao-do-paulista-de-futsal.ghtml",
+      "data": "2026-12-17"
+    },
+    {
       "titulo": "Sorocaba x Corinthians: final do Paulista de Futsal tem briga generalizada e seis expulsões",
       "fonte": "ge",
       "url": "https://ge.globo.com/sp/tem-esporte/futsal/noticia/2026/12/17/sorocaba-x-corinthians-final-do-paulista-de-futsal-tem-briga-generalizada-e-seis-expulsoes.ghtml",
@@ -519,9 +531,9 @@
       "data": "2026-12-17"
     },
     {
-      "titulo": "Copa Sul-Americana 2027: veja classificados e quando os brasileiros estreiam",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/copa-sul-americana/noticia/2026/12/17/copa-sul-americana-2027-veja-classificados-e-quando-os-brasileiros-estreiam.ghtml",
+      "titulo": "Corinthians perde para o Magnus na prorrogação e fica com o vice do Paulista de Futsal",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546194/corinthians-perde-para-o-magnus-na-prorrogacao-e-fica-com-o-vice-do-paulista-de-futsal",
       "data": "2026-12-17"
     },
     {
@@ -540,18 +552,6 @@
       "titulo": "Corinthians rescinde com goleira que jogou apenas uma partida",
       "fonte": "Meu Timão",
       "url": "https://www.meutimao.com.br/noticias-do-corinthians/546246/corinthians-rescinde-com-goleira-que-jogou-apenas-uma-partida",
-      "data": "2026-12-17"
-    },
-    {
-      "titulo": "Justiça nega pedido para liberar posse provisória de Janikian e conselheiros no Corinthians",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546245/justica-nega-pedido-para-liberar-posse-provisoria-de-janikian-e-conselheiros-no-corinthians",
-      "data": "2026-12-17"
-    },
-    {
-      "titulo": "Técnico do Corinthians Sub-17 brinca com vitória sobre ex-clube e valoriza campanha do rival",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546157/tecnico-do-corinthians-sub-17-brinca-com-vitoria-sobre-ex-clube-e-valoriza-campanha-do-rival",
       "data": "2026-12-17"
     }
   ]
