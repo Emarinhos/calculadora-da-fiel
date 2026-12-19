@@ -483,6 +483,12 @@
   },
   "noticias": [
     {
+      "titulo": "Raio-x: Corinthians dispensa 93% dos jogadores contratados para a base na gestão Augusto Melo",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/19/raio-x-corinthians-dispensa-93percent-dos-jogadores-da-base-contratados-na-gestao-augusto-melo.ghtml",
+      "data": "2026-12-19"
+    },
+    {
       "titulo": "Corinthians fecha patrocínio de R$ 24 milhões e quase dobra valor de espaço no peito da camisa",
       "fonte": "ge",
       "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/18/corinthians-fecha-patrocinio-de-r-24-milhoes-e-quase-dobra-valor-do-escudeto-na-camisa.ghtml",
@@ -519,6 +525,12 @@
       "data": "2026-12-18"
     },
     {
+      "titulo": "Editora prepara livro em homenagem aos 60 anos da Gaviões da Fiel",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546288/editora-prepara-livro-em-homenagem-aos-60-anos-da-gavioes-da-fiel",
+      "data": "2026-12-18"
+    },
+    {
       "titulo": "Corinthians melhora retrospecto na Neo Química Arena com título da Supercopa Sub-17",
       "fonte": "Meu Timão",
       "url": "https://www.meutimao.com.br/noticias-do-corinthians/546260/corinthians-melhora-retrospecto-na-neo-quimica-arena-com-titulo-da-supercopa-sub-17",
@@ -540,18 +552,6 @@
       "titulo": "Especialista crava SAF como solução para a crise do Corinthians: 'Questão de tempo'",
       "fonte": "Meu Timão",
       "url": "https://www.meutimao.com.br/noticias-do-corinthians/546259/especialista-crava-saf-como-solucao-para-a-crise-do-corinthians-questao-de-tempo",
-      "data": "2026-12-18"
-    },
-    {
-      "titulo": "Corinthians renova com lateral da base até o fim de 2027",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546293/corinthians-renova-com-lateral-da-base-ate-o-fim-de-2027",
-      "data": "2026-12-18"
-    },
-    {
-      "titulo": "Corinthians deve renovar o empréstimo de Matheus Pereira? Vote na enquete do Meu Timão!",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546269/corinthians-deve-renovar-o-emprestimo-de-matheus-pereira-vote-na-enquete-do-meu-timao",
       "data": "2026-12-18"
     }
   ]
