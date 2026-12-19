@@ -483,9 +483,63 @@
   },
   "noticias": [
     {
+      "titulo": "Corinthians busca acordo com empresário e Napoli para receber ao menos 50% da venda de André",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/19/corinthians-busca-acordo-com-empresario-e-napoli-para-receber-ao-menos-50percent-da-venda-de-andre.ghtml",
+      "data": "2026-12-19"
+    },
+    {
+      "titulo": "Corinthians encaminha empréstimo de Pedro Raul ao Internacional",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/19/corinthians-encaminha-emprestimo-de-pedro-raul-ao-internacional.ghtml",
+      "data": "2026-12-19"
+    },
+    {
       "titulo": "Raio-x: Corinthians dispensa 93% dos jogadores contratados para a base na gestão Augusto Melo",
       "fonte": "ge",
       "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/19/raio-x-corinthians-dispensa-93percent-dos-jogadores-da-base-contratados-na-gestao-augusto-melo.ghtml",
+      "data": "2026-12-19"
+    },
+    {
+      "titulo": "Corinthians avança nas negociações para renovar com zagueira titular",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546330/corinthians-avanca-nas-negociacoes-para-renovar-com-zagueira-titular",
+      "data": "2026-12-19"
+    },
+    {
+      "titulo": "Armando Mendonça detalha acordos financeiros do Corinthians e explica decisões enquanto interino",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546306/armando-mendonca-detalha-acordos-financeiros-do-corinthians-e-explica-decisoes-enquanto-interino",
+      "data": "2026-12-19"
+    },
+    {
+      "titulo": "Corinthians terá reapresentação dividida em grupos; titulares voltarão aos treinos em janeiro",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546328/corinthians-tera-reapresentacao-dividida-em-grupos-titulares-voltarao-aos-treinos-em-janeiro",
+      "data": "2026-12-19"
+    },
+    {
+      "titulo": "Corinthians acerta empréstimo de Pedro Raul para clube da Série B",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546324/corinthians-acerta-emprestimo-de-pedro-raul-para-clube-da-serie-b",
+      "data": "2026-12-19"
+    },
+    {
+      "titulo": "Autor de gol do título mundial do Corinthians explica fala sobre troféu mais importante de carreira",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546314/autor-de-gol-do-titulo-mundial-do-corinthians-explica-fala-sobre-trofeu-mais-importante-de-carreira",
+      "data": "2026-12-19"
+    },
+    {
+      "titulo": "Presidente do Corinthians fala sobre possível saída de dupla do ataque e revela luta por Kaio César",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546308/presidente-do-corinthians-fala-sobre-possivel-saida-de-dupla-do-ataque-e-revela-luta-por-kaio-cesar",
+      "data": "2026-12-19"
+    },
+    {
+      "titulo": "Ariel Godoi se despede do Corinthians e revela sonho realizado ao vestir a camisa alvinegra",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546322/ariel-godoi-se-despede-do-corinthians-e-revela-sonho-realizado-ao-vestir-a-camisa-alvinegra",
       "data": "2026-12-19"
     },
     {
@@ -499,60 +553,6 @@
       "fonte": "Meu Timão",
       "url": "https://www.meutimao.com.br/noticias-do-corinthians/546302/corinthians-prepara-mudanca-no-comando-tecnico-do-futsal-e-mira-ex-treinador-multicampeao",
       "data": "2026-12-19"
-    },
-    {
-      "titulo": "Corinthians negocia 'acordo amigável' para evitar dívida milionária com Yuri Alberto e Zenit",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546299/corinthians-negocia-acordo-amigavel-para-evitar-divida-milionaria-com-yuri-alberto-e-zenit",
-      "data": "2026-12-19"
-    },
-    {
-      "titulo": "Últimas do Corinthians: atacante oferecido, porcentagem de volante e posse provisória",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546301/ultimas-do-corinthians-atacante-oferecido-porcentagem-de-volante-e-posse-provisoria",
-      "data": "2026-12-19"
-    },
-    {
-      "titulo": "Corinthians fecha patrocínio de R$ 24 milhões e quase dobra valor de espaço no peito da camisa",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/18/corinthians-fecha-patrocinio-de-r-24-milhoes-e-quase-dobra-valor-do-escudeto-na-camisa.ghtml",
-      "data": "2026-12-18"
-    },
-    {
-      "titulo": "Homem forte da gestão Stabile, superintendente da Arena é desligado do Corinthians",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/18/homem-forte-da-gestao-stabile-superintendente-da-arena-e-desligado-do-corinthians.ghtml",
-      "data": "2026-12-18"
-    },
-    {
-      "titulo": "Miguel Moscardo assina primeiro contrato profissional no Corinthians; veja detalhes",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/18/miguel-moscardo-assina-primeiro-contrato-profissional-no-corinthians-veja-detalhes.ghtml",
-      "data": "2026-12-18"
-    },
-    {
-      "titulo": "Pedro Raul é sondado pelo Inter e discute futuro no Corinthians",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/18/pedro-raul-e-sondado-pelo-inter-e-discute-futuro-no-corinthians.ghtml",
-      "data": "2026-12-18"
-    },
-    {
-      "titulo": "Justiça restabelece posse de presidente e conselheiros do Corinthians",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/18/justica-restabelece-provisoriamente-posse-de-presidente-e-conselheiros-do-corinthians.ghtml",
-      "data": "2026-12-18"
-    },
-    {
-      "titulo": "Dos cortes no elenco aos títulos: os bastidores da reconstrução da base do Corinthians",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/18/dos-cortes-no-elenco-aos-titulos-os-bastidores-da-reconstrucao-da-base-do-corinthians.ghtml",
-      "data": "2026-12-18"
-    },
-    {
-      "titulo": "Jornalistas preparam livro sobre 60 anos dos Gaviões e o torcedor do Corinthians pode ajudar",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546288/jornalistas-preparam-livro-sobre-60-anos-dos-gavioes-e-o-torcedor-do-corinthians-pode-ajudar",
-      "data": "2026-12-18"
     }
   ]
 }
