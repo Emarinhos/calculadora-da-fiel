@@ -483,6 +483,30 @@
   },
   "noticias": [
     {
+      "titulo": "Presidente eleito do Corinthians quer venda de naming rights da Arena por mais de R$ 1 bilhão",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/21/presidente-eleito-do-corinthians-quer-venda-de-naming-rights-da-arena-por-mais-de-r-1-bilhao.ghtml",
+      "data": "2026-12-21"
+    },
+    {
+      "titulo": "Presidente eleito do Corinthians critica postura de Yuri Alberto: \"Ingratidão absurda dele\"",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/21/presidente-eleito-do-corinthians-critica-postura-de-yuri-alberto-ingratidao-absurda-dele.ghtml",
+      "data": "2026-12-21"
+    },
+    {
+      "titulo": "Corinthians edita foto de Medina e tira escudo do Atlético-MG; surfista reage: \"Agora sim\"",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/surfe/wsl/noticia/2026/12/21/corinthians-edita-foto-de-medina-e-tira-escudo-do-atletico-mg-surfista-reage-agora-sim.ghtml",
+      "data": "2026-12-21"
+    },
+    {
+      "titulo": "Presidente eleito do Corinthians confirma Fernando Alba como diretor estatutário de futebol",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/21/presidente-eleito-do-corinthians-confirma-fernando-alba-como-diretor-estatutario-de-futebol.ghtml",
+      "data": "2026-12-21"
+    },
+    {
       "titulo": "Corinthians atrasa vale-alimentação de Natal e parcela do 13º salário dos funcionários",
       "fonte": "ge",
       "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/21/corinthians-atrasa-vale-alimentacao-de-natal-e-parcela-do-13o-salario-dos-funcionarios.ghtml",
@@ -507,51 +531,27 @@
       "data": "2026-12-21"
     },
     {
-      "titulo": "Yuri Alberto prioriza Europa, mas não descarta seguir no Brasil depois de acordo com Corinthians",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/21/yuri-alberto-prioriza-europa-mas-nao-descarta-seguir-no-brasil-depois-de-acordo-com-corinthians.ghtml",
+      "titulo": "Fiel não apoia permanência de volante de maneira quase unânime",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546396/fiel-nao-apoia-permanencia-de-volante-de-maneira-quase-unanime",
       "data": "2026-12-21"
     },
     {
-      "titulo": "Corinthians não recebeu R$ 65 milhões negociados por Janikian; interino explica ao Meu Timão",
+      "titulo": "Corinthians perde para o Cruzeiro e dá adeus à sequência invicta no NBB",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546421/corinthians-nao-recebeu-r-65-milhoes-negociados-por-janikian-interino-explica-ao-meu-timao",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546434/corinthians-perde-para-o-cruzeiro-e-da-adeus-a-sequencia-invicta-no-nbb",
       "data": "2026-12-21"
     },
     {
-      "titulo": "Corinthians defende invencibilidade diante do Cruzeiro para estender sequência positiva no NBB",
+      "titulo": "Futuro presidente do Corinthians confirma saída de Iris Sesso; Erasmo Damiani é confirmado na base",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546403/corinthians-defende-invencibilidade-diante-do-cruzeiro-para-estender-sequencia-positiva-no-nbb",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546441/futuro-presidente-do-corinthians-confirma-saida-de-iris-sesso-erasmo-damiani-e-confirmado-na-base",
       "data": "2026-12-21"
     },
     {
-      "titulo": "Corinthians busca emendar quatro vitórias seguidas como mandante na atual temporada do NBB",
+      "titulo": "Corinthians terá o retorno de Lúcio Blanco como administrador da Neo Química Arena",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546368/corinthians-busca-emendar-quatro-vitorias-seguidas-como-mandante-na-atual-temporada-do-nbb",
-      "data": "2026-12-21"
-    },
-    {
-      "titulo": "Advogado de Yuri Alberto revela bastidores de acordo com Corinthians e destaca postura do atacante",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546420/advogado-de-yuri-alberto-revela-bastidores-de-acordo-com-corinthians-e-destaca-postura-do-atacante",
-      "data": "2026-12-21"
-    },
-    {
-      "titulo": "Estádio do Corinthians tem todos os ingressos esgotados para a Copa do Mundo Feminina",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546414/estadio-do-corinthians-tem-todos-os-ingressos-esgotados-para-a-copa-do-mundo-feminina",
-      "data": "2026-12-21"
-    },
-    {
-      "titulo": "Corinthians rescinde com zagueiro que atuou uma vez pela equipe Sub-17",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546410/corinthians-rescinde-com-zagueiro-que-atuou-uma-vez-pela-equipe-sub-17",
-      "data": "2026-12-21"
-    },
-    {
-      "titulo": "Corinthians chega a cinco meses de atraso no pagamento de direitos de imagem do elenco",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546418/corinthians-chega-a-cinco-meses-de-atraso-no-pagamento-de-direitos-de-imagem-do-elenco",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546433/corinthians-tera-o-retorno-de-lucio-blanco-como-administrador-da-neo-quimica-arena",
       "data": "2026-12-21"
     }
   ]
