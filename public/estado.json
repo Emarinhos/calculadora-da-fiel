@@ -483,6 +483,12 @@
   },
   "noticias": [
     {
+      "titulo": "Jogadores do Corinthians não queriam reapresentação neste ano devido a atrasos salariais",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/22/corinthians-muda-data-da-reapresentacao-elenco-queria-voltar-so-em-2027-devido-a-atrasos-salariais.ghtml",
+      "data": "2026-12-22"
+    },
+    {
       "titulo": "Matheus Bidu acelera processo e inicia fisioterapia nas férias para ficar à disposição do Corinthians",
       "fonte": "ge",
       "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/22/matheus-bidu-acelera-processo-e-inicia-fisioterapia-nas-ferias-para-ficar-a-disposicao-do-corinthians.ghtml",
@@ -525,33 +531,27 @@
       "data": "2026-12-22"
     },
     {
-      "titulo": "Corinthians reintegra o lateral-direito Léo Maná",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/22/corinthians-reintegra-o-lateral-direito-leo-mana.ghtml",
+      "titulo": "Ala do Corinthians avalia desempenho da equipe em ano conturbado no Futsal",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546366/ala-do-corinthians-avalia-desempenho-da-equipe-em-ano-conturbado-no-futsal",
       "data": "2026-12-22"
     },
     {
-      "titulo": "Corinthians encerra segunda maior sequência invicta no NBB em derrota para o Cruzeiro",
+      "titulo": "Corinthians sofre primeira derrota para o Cruzeiro no basquete",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546444/corinthians-encerra-segunda-maior-sequencia-invicta-no-nbb-em-derrota-para-o-cruzeiro",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546445/corinthians-sofre-primeira-derrota-para-o-cruzeiro-no-basquete",
       "data": "2026-12-22"
     },
     {
-      "titulo": "Coletivo do Corinthians pede revogação de reajuste nas mensalidades para 2027",
+      "titulo": "Matheus Bidu publica vídeo de recuperação após realização de cirurgia",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546493/coletivo-do-corinthians-pede-revogacao-de-reajuste-nas-mensalidades-para-2027",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546498/matheus-bidu-publica-video-de-recuperacao-apos-realizacao-de-cirurgia",
       "data": "2026-12-22"
     },
     {
-      "titulo": "Presidente do Cuiabá rebate falas de Armando Mendonça sobre dívida com o Corinthians",
+      "titulo": "Corinthians deve renovar o empréstimo de Kaio César? Vote na enquete do Meu Timão!",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546490/presidente-do-cuiaba-rebate-falas-de-armando-mendonca-sobre-divida-com-o-corinthians",
-      "data": "2026-12-22"
-    },
-    {
-      "titulo": "Saiba como adquirir os ingressos para assistir ao jogo entre Corinthians e Minas no NBB",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546488/saiba-como-adquirir-os-ingressos-para-assistir-ao-jogo-entre-corinthians-e-minas-no-nbb",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546397/corinthians-deve-renovar-o-emprestimo-de-kaio-cesar-vote-na-enquete-do-meu-timao",
       "data": "2026-12-22"
     }
   ]
