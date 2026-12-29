@@ -483,6 +483,24 @@
   },
   "noticias": [
     {
+      "titulo": "Gabriel Amaral é o favorito para assumir o comando do sub-17 do Corinthians",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/28/gabriel-amaral-e-o-favorito-para-assumir-o-comando-do-sub-17-do-corinthians.ghtml",
+      "data": "2026-12-28"
+    },
+    {
+      "titulo": "Corinthians aguarda retorno de três emprestados para definir futuro; veja planos do clube",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/28/corinthians-aguarda-retorno-de-tres-emprestados-para-definir-futuro-veja-planos-do-clube.ghtml",
+      "data": "2026-12-28"
+    },
+    {
+      "titulo": "Ricardinho realiza primeira reunião com funcionários do Corinthians no CT",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/28/ricardinho-realiza-primeira-reuniao-com-funcionarios-do-corinthians-no-ct.ghtml",
+      "data": "2026-12-28"
+    },
+    {
       "titulo": "Guilherme Nascimento deixa o sub-17 do Corinthians para integrar a comissão de Seedorf",
       "fonte": "ge",
       "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/28/guilherme-nascimento-deixa-o-sub-17-do-corinthians-para-integrar-comissao-de-seedorf.ghtml",
@@ -507,51 +525,33 @@
       "data": "2026-12-28"
     },
     {
-      "titulo": "Corinthians busca terminar o ano do basquete com vitória pela terceira temporada consecutiva",
+      "titulo": "Brabinhas do Corinthians Sub-17 igualam menor número de derrotas da própria história em 2026",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546665/corinthians-busca-terminar-o-ano-do-basquete-com-vitoria-pela-terceira-temporada-consecutiva",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546654/brabinhas-do-corinthians-sub-17-igualam-menor-numero-de-derrotas-da-propria-historia-em-2026",
       "data": "2026-12-28"
     },
     {
-      "titulo": "Guilherme Nascimento é promovido ao profissional do Corinthians; Sub-17 deve ter solução caseira",
+      "titulo": "Executivo do Novorizontino detalha concorrência em busca por atacante do Corinthians",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546724/guilherme-nascimento-e-promovido-ao-profissional-do-corinthians-sub-17-deve-ter-solucao-caseira",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546737/executivo-do-novorizontino-detalha-concorrencia-em-busca-por-atacante-do-corinthians",
       "data": "2026-12-28"
     },
     {
-      "titulo": "Corinthians oficializa mudanças no departamento de futebol profissional para 2027",
+      "titulo": "Basquete do Corinthians volta a atuar no Ginásio Wlamir Marques após mais de um mês",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546722/corinthians-oficializa-mudancas-no-departamento-de-futebol-profissional-para-2027",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546638/basquete-do-corinthians-volta-a-atuar-no-ginasio-wlamir-marques-apos-mais-de-um-mes",
       "data": "2026-12-28"
     },
     {
-      "titulo": "Corinthians promove mudanças na preparação de goleiros do elenco profissional",
+      "titulo": "Ex-lateral do Corinthians pondera sobre pedidos na Justiça de Yuri Alberto e André",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546720/corinthians-promove-mudancas-na-preparacao-de-goleiros-do-elenco-profissional",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546696/ex-lateral-do-corinthians-pondera-sobre-pedidos-na-justica-de-yuri-alberto-e-andre",
       "data": "2026-12-28"
     },
     {
-      "titulo": "Você é favorável à transformação do Corinthians em uma SAF em 2027? Vote na enquete",
+      "titulo": "Ex-auxiliar se despede do Corinthians após oito meses de clube",
       "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546700/voce-e-favoravel-a-transformacao-do-corinthians-em-uma-saf-em-2027-vote-na-enquete",
-      "data": "2026-12-28"
-    },
-    {
-      "titulo": "Corinthians determina fim de gratuidades para convidados e estacionamento no Parque São Jorge",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546719/corinthians-determina-fim-de-gratuidades-para-convidados-e-estacionamento-no-parque-sao-jorge",
-      "data": "2026-12-28"
-    },
-    {
-      "titulo": "Torcida do Corinthians espera mais oportunidades para zagueiro em 2027",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546669/torcida-do-corinthians-espera-mais-oportunidades-para-zagueiro-em-2027",
-      "data": "2026-12-28"
-    },
-    {
-      "titulo": "Ex-goleiro do Corinthians Futsal é anunciado por clube de São Paulo",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546714/ex-goleiro-do-corinthians-futsal-e-anunciado-por-clube-de-sao-paulo",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546734/ex-auxiliar-se-despede-do-corinthians-apos-oito-meses-de-clube",
       "data": "2026-12-28"
     }
   ]
