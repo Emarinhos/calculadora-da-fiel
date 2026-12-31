@@ -483,6 +483,12 @@
   },
   "noticias": [
     {
+      "titulo": "Nove jogadores encerram contrato com o Corinthians; veja quem pode seguir em 2027",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/31/nove-jogadores-encerram-contrato-com-o-corinthians-veja-quem-pode-seguir-em-2027.ghtml",
+      "data": "2026-12-31"
+    },
+    {
       "titulo": "Resumo da Central: Botafogo anuncia três, Grêmio fecha com Melk e Carrascal fala sobre futuro no Fla",
       "fonte": "ge",
       "url": "https://ge.globo.com/pe/futebol/noticia/2026/12/30/resumo-da-central-botafogo-anuncia-tres-gremio-fecha-com-melk-e-carrascal-fala-sobre-futuro-no-fla.ghtml",
@@ -498,6 +504,12 @@
       "titulo": "Como o scout do Corinthians ajuda Ricardinho a planejar elenco de 2027 em meio aos transfer bans",
       "fonte": "ge",
       "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/30/como-o-scout-do-corinthians-ajuda-ricardinho-a-planejar-elenco-de-2027-em-meio-aos-transfer-bans.ghtml",
+      "data": "2026-12-30"
+    },
+    {
+      "titulo": "Técnico do Corinthians pede cautela com 'reforços' do Sub-17 na Copinha e detalha integração",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546762/tecnico-do-corinthians-pede-cautela-com-reforcos-do-sub-17-na-copinha-e-detalha-integracao",
       "data": "2026-12-30"
     },
     {
@@ -540,18 +552,6 @@
       "titulo": "Lateral minimiza pressão do Corinthians na Copinha e ressalta trabalho da comissão técnica",
       "fonte": "Meu Timão",
       "url": "https://www.meutimao.com.br/noticias-do-corinthians/546770/lateral-minimiza-pressao-do-corinthians-na-copinha-e-ressalta-trabalho-da-comissao-tecnica",
-      "data": "2026-12-30"
-    },
-    {
-      "titulo": "Corinthians encerra ano do basquete com vitória pela terceira temporada consecutiva",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546797/corinthians-encerra-ano-do-basquete-com-vitoria-pela-terceira-temporada-consecutiva",
-      "data": "2026-12-30"
-    },
-    {
-      "titulo": "CBF divulga datas do calendário de futebol da base masculina em 2027",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546798/cbf-divulga-datas-do-calendario-de-futebol-da-base-masculina-em-2027",
       "data": "2026-12-30"
     }
   ]
