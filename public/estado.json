@@ -483,6 +483,12 @@
   },
   "noticias": [
     {
+      "titulo": "Copinha 2027 começa neste sábado com quatro jogos; veja tudo sobre o torneio",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/noticia/2027/01/02/copinha-2027-comeca-neste-sabado-com-quatro-jogos-veja-tudo-sobre-o-torneio.ghtml",
+      "data": "2027-01-02"
+    },
+    {
       "titulo": "Campeão da Libertadores pelo Corinthians, Leandro Castán fará estreia como técnico na Copinha",
       "fonte": "ge",
       "url": "https://ge.globo.com/sp/tem-esporte/futebol/copa-sp-de-futebol-junior/noticia/2027/01/01/campeao-da-libertadores-pelo-corinthians-leandro-castan-fara-estreia-como-tecnico-na-copinha.ghtml",
@@ -492,6 +498,30 @@
       "titulo": "Corinthians inicia 2027 com transfer ban há 225 dias e grave crise financeira",
       "fonte": "ge",
       "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2027/01/01/corinthians-inicia-2027-com-transfer-ban-ha-225-dias-e-grave-crise-financeira.ghtml",
+      "data": "2027-01-01"
+    },
+    {
+      "titulo": "Zagueiro campeão da Libertadores projeta reencontro contra Corinthians na Copinha",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546887/zagueiro-campeao-da-libertadores-projeta-reencontro-contra-corinthians-na-copinha",
+      "data": "2027-01-01"
+    },
+    {
+      "titulo": "Atacante fecha dezembro de 2026 com a maior avaliação em jogo solitário do Corinthians",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546869/atacante-fecha-dezembro-de-2026-com-a-maior-avaliacao-em-jogo-solitario-do-corinthians",
+      "data": "2027-01-01"
+    },
+    {
+      "titulo": "Guerrero é oferecido ao Corinthians, mas contratação é vetada pela nova gestão",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546904/guerrero-e-oferecido-ao-corinthians-mas-contratacao-e-vetada-pela-nova-gestao",
+      "data": "2027-01-01"
+    },
+    {
+      "titulo": "OitoMeia se despede do Corinthians e afirma ter realizado sonho de defender o clube aos 40 anos",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546903/oitomeia-se-despede-do-corinthians-e-afirma-ter-realizado-sonho-de-defender-o-clube-aos-40-anos",
       "data": "2027-01-01"
     },
     {
@@ -522,36 +552,6 @@
       "titulo": "Organizada do Corinthians confirma fim de punição da FPF e anuncia retorno aos estádios em 2027",
       "fonte": "Meu Timão",
       "url": "https://www.meutimao.com.br/noticias-do-corinthians/546899/organizada-do-corinthians-confirma-fim-de-punicao-da-fpf-e-anuncia-retorno-aos-estadios-em-2027",
-      "data": "2027-01-01"
-    },
-    {
-      "titulo": "Corinthians promoveu apenas uma estreia de jogadores da base ao profissional em 2026",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546882/corinthians-promoveu-apenas-uma-estreia-de-jogadores-da-base-ao-profissional-em-2026",
-      "data": "2027-01-01"
-    },
-    {
-      "titulo": "Saiba quais jogadores do Corinthians ainda não devem ser opção para Seedorf no início de 2027",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546879/saiba-quais-jogadores-do-corinthians-ainda-nao-devem-ser-opcao-para-seedorf-no-inicio-de-2027",
-      "data": "2027-01-01"
-    },
-    {
-      "titulo": "Torcida do Corinthians define prioridade para as competições de 2027; veja resultado da enquete",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546883/torcida-do-corinthians-define-prioridade-para-as-competicoes-de-2027-veja-resultado-da-enquete",
-      "data": "2027-01-01"
-    },
-    {
-      "titulo": "Corinthians se prepara para nova 'maratona' em janeiro com duas competições",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546851/corinthians-se-prepara-para-nova-maratona-em-janeiro-com-duas-competicoes",
-      "data": "2027-01-01"
-    },
-    {
-      "titulo": "Corinthians aguarda presidente eleito para definir comprar de destaque do Sub-17",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546890/corinthians-aguarda-posse-de-presidente-eleito-para-definir-comprar-de-destaque-do-sub-17",
       "data": "2027-01-01"
     }
   ]
