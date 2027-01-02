@@ -483,9 +483,51 @@
   },
   "noticias": [
     {
+      "titulo": "Elenco do Corinthians se reapresenta para pré-temporada com baixas e valores a receber",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2027/01/02/elenco-do-corinthians-se-reapresenta-para-pre-temporada-com-baixas-e-valores-a-receber.ghtml",
+      "data": "2027-01-02"
+    },
+    {
       "titulo": "Copinha 2027 começa neste sábado com quatro jogos; veja tudo sobre o torneio",
       "fonte": "ge",
       "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/noticia/2027/01/02/copinha-2027-comeca-neste-sabado-com-quatro-jogos-veja-tudo-sobre-o-torneio.ghtml",
+      "data": "2027-01-02"
+    },
+    {
+      "titulo": "Gustavo Henrique minimiza dívidas e projeta 2027 com novo presidente no Corinthians",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546918/gustavo-henrique-minimiza-dividas-e-projeta-2027-com-novo-presidente-no-corinthians",
+      "data": "2027-01-02"
+    },
+    {
+      "titulo": "Corinthians acerta a contratação de pivô com passagem pela base",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546914/corinthians-acerta-a-contratacao-de-pivo-com-passagem-pela-base",
+      "data": "2027-01-02"
+    },
+    {
+      "titulo": "Corinthians oficializa saída de patrocinadora após três anos de parceria",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546913/corinthians-oficializa-saida-de-patrocinadora-apos-tres-anos-de-parceria",
+      "data": "2027-01-02"
+    },
+    {
+      "titulo": "Ex-volante do Corinthians explica motivos de sua saída e agradece apoio da Fiel",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546906/ex-volante-do-corinthians-explica-motivos-de-sua-saida-e-agradece-apoio-da-fiel",
+      "data": "2027-01-02"
+    },
+    {
+      "titulo": "Ausências esperadas e novidades: elenco do Corinthians inicia pré-temporada de 2027",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546885/ausencias-esperadas-e-novidades-elenco-do-corinthians-inicia-pre-temporada-de-2027",
+      "data": "2027-01-02"
+    },
+    {
+      "titulo": "Últimas do Corinthians: espera por joia do Sub-17, jogadores em fim de contrato e Guerrero ofertado",
+      "fonte": "Meu Timão",
+      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546905/ultimas-do-corinthians-espera-por-joia-do-sub-17-jogadores-em-fim-de-contrato-e-guerrero-ofertado",
       "data": "2027-01-02"
     },
     {
@@ -510,48 +552,6 @@
       "titulo": "Atacante fecha dezembro de 2026 com a maior avaliação em jogo solitário do Corinthians",
       "fonte": "Meu Timão",
       "url": "https://www.meutimao.com.br/noticias-do-corinthians/546869/atacante-fecha-dezembro-de-2026-com-a-maior-avaliacao-em-jogo-solitario-do-corinthians",
-      "data": "2027-01-01"
-    },
-    {
-      "titulo": "Guerrero é oferecido ao Corinthians, mas contratação é vetada pela nova gestão",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546904/guerrero-e-oferecido-ao-corinthians-mas-contratacao-e-vetada-pela-nova-gestao",
-      "data": "2027-01-01"
-    },
-    {
-      "titulo": "OitoMeia se despede do Corinthians e afirma ter realizado sonho de defender o clube aos 40 anos",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546903/oitomeia-se-despede-do-corinthians-e-afirma-ter-realizado-sonho-de-defender-o-clube-aos-40-anos",
-      "data": "2027-01-01"
-    },
-    {
-      "titulo": "Ator de Casagrande relata encanto pelo ex-atacante e por sua relação com Sócrates",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546830/ator-de-casagrande-relata-encanto-pelo-ex-atacante-e-por-sua-relacao-com-socrates",
-      "data": "2027-01-01"
-    },
-    {
-      "titulo": "Lateral se despede do Corinthians após três temporadas no clube",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546902/lateral-se-despede-do-corinthians-apos-tres-temporadas-no-clube",
-      "data": "2027-01-01"
-    },
-    {
-      "titulo": "Qual é a sua expectativa para a campanha do Corinthians na Copinha? Vote na enquete do Meu Timão!",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546901/qual-e-a-sua-expectativa-para-a-campanha-do-corinthians-na-copinha-vote-na-enquete-do-meu-timao",
-      "data": "2027-01-01"
-    },
-    {
-      "titulo": "Armador do Corinthians encerra primeiro turno na liderança de assistências do NBB",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546831/armador-do-corinthians-encerra-primeiro-turno-na-lideranca-de-assistencias-do-nbb",
-      "data": "2027-01-01"
-    },
-    {
-      "titulo": "Organizada do Corinthians confirma fim de punição da FPF e anuncia retorno aos estádios em 2027",
-      "fonte": "Meu Timão",
-      "url": "https://www.meutimao.com.br/noticias-do-corinthians/546899/organizada-do-corinthians-confirma-fim-de-punicao-da-fpf-e-anuncia-retorno-aos-estadios-em-2027",
       "data": "2027-01-01"
     }
   ]
